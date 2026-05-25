@@ -1,0 +1,14 @@
+{
+  "name": "wechat-html-editor-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/content/content.js --bundle --format=iife --platform=browser --outfile=dist/content.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.5",
+    "jsdom": "^29.1.1"
+  }
+}
