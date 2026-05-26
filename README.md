@@ -1,4 +1,4 @@
-# WeChat HTML Editor
+# WeChat Article Style Editor
 
 Chrome 扩展，用于在微信公众号后台文章编辑页中，通过自定义 HTML 内容实现更自由的排版，并将最终效果直接写入正文。
 

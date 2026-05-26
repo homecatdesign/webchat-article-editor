@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "WeChat HTML Editor",
+  "name": "WeChat Article Style Editor",
   "version": "0.1.0",
   "description": "用于公众号文章排版与文章样式自定义编辑的 Chrome 扩展。",
   "icons": {
