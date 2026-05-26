@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "esbuild src/content/content.js --bundle --format=iife --platform=browser --outfile=dist/content.js",
+    "package:release": "node scripts/create_release.js",
     "test": "node --test"
   },
   "devDependencies": {
