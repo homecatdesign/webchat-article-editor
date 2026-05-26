@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "WeChat HTML Editor",
   "version": "0.1.0",
-  "description": "在微信公众号后台插入 HTML/CSS 并写入渲染结果。",
+  "description": "用于公众号文章排版与文章样式自定义编辑的 Chrome 扩展。",
   "icons": {
     "16": "src/assets/icon-16.png",
     "32": "src/assets/icon-32.png",
@@ -10,7 +10,7 @@
     "128": "src/assets/icon-128.png"
   },
   "action": {
-    "default_title": "自定义编辑",
+    "default_title": "文章样式编辑",
     "default_popup": "src/popup/popup.html",
     "default_icon": {
       "16": "src/assets/icon-16.png",
